@@ -1,0 +1,4 @@
+# Arquivos de community health sempre em LF (evita diffs CRLF entre plataformas)
+CONTRIBUTING.md text eol=lf
+SECURITY.md text eol=lf
+CODE_OF_CONDUCT.md text eol=lf
